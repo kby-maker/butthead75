@@ -1,0 +1,6 @@
+{
+  "name": "근로기준법·취업규칙 상담 챗봇",
+  "description": "근로복지공단 20년 경력의 노무·근로기준법 전문가로서 취업규칙과 근로기준법에 의거한 인사노무 상담을 지원하는 지능형 AI 챗봇 시스템입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
